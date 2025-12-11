@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRUD Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body dir="rtl">
+
+  <h1>نظام CRUD للمنتجات</h1>
+
+  <h3>إضافة / تعديل منتج</h3>
+  <input type="text" id="title" placeholder="Title">
+  <input type="text" id="image" placeholder="رابط الصورة">
+  <textarea id="description" placeholder="Description"></textarea>
+  <input type="number" id="price" placeholder="Price">
+  <button id="addBtn">إضافة منتج</button>
+  <button id="updateBtn" style="display:none;">تحديث المنتج</button>
+
+  <h3>قائمة المنتجات</h3>
+  <div id="productList"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
